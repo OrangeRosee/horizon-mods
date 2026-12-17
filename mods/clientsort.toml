@@ -1,0 +1,38 @@
+id = "clientsort"
+kind = "native-mod"
+name = "ClientSort"
+summary = "Sort inventories and move items between them with a key or a button, from the client alone. A port of ClientSort by TerminalMC."
+description = """
+Sorting and moving items in inventories, from the client alone: it works on any server.
+
+A Horizon port of [ClientSort](https://modrinth.com/mod/clientsort) by TerminalMC ([source](https://github.com/TerminalMC/ClientSort)). The sort orders, operations and policies are translated from the original's Java source (version 3.104.1 for 26.3) to Rust; the button textures, translations and icon are the original's. Apache-2.0, as the original.
+
+**What it does**
+
+- Sort an inventory with the middle mouse button over a slot, or with a button beside it. Orders: creative tab order, quantity (Shift), alphabet (Ctrl) and raw id (Alt), each changeable.
+- Fill stacks, restock (move only items already on the other side) and transfer everything, between the player inventory and a container.
+- Small buttons for each operation, and keys for each (Options > Controls).
+- Per-inventory policies: which operations and buttons, button position, ignored slots, an operation run automatically on opening.
+- An editor on the inventory screen: right-click a button to open it, drag the buttons, show or hide them, ignore slots.
+- Start and end item lists for sorting, type match tags, interaction sounds. Every option on Options > Mods, in English and Russian.
+
+**Differences from the original:** no server acceleration (the operations always click from the client), no buttons in the creative inventory screen, the editor is on the inventory screen itself, and the item lists are edited with `/clientsort` or in `horizon-mod-data/clientsort/lists.txt`.
+
+Native source mod: install it on the launcher's Mods page, press Build there, and confirm the native-code warning.
+"""
+authors = ["OrangeRosee"]
+owners = ["OrangeRosee"]
+owner_ids = [365007340]
+license = "Apache-2.0"
+source = "https://github.com/OrangeRosee/clientsort"
+icon = "icons/clientsort.png"
+categories = ["utility", "storage"]
+tags = ["inventory", "sorting", "port"]
+
+[[versions]]
+version = "0.1.1"
+published = "2026-12-17"
+game = "26.3"
+file = "clientsort-0.1.1.hmod"
+sha256 = "c1691537178a4282515ed5ff015ac7be0980bc293b16c8e6337f7941a19144f2"
+changelog = "First release: a port of ClientSort 3.104.1. Pinned to Horizon 8c40222 and Horizon Mixins e59da90."
