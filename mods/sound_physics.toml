@@ -27,7 +27,7 @@ owner_ids = [365007340]
 license = "GPL-3.0-only"
 source = "https://github.com/OrangeRosee/sound_physics"
 icon = "icons/sound_physics.png"
-categories = ["atmosphere"]
+categories = ["utility"]
 tags = ["sound", "audio", "echo", "port"]
 
 [[versions]]
